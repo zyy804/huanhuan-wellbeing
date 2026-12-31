@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f6f1">
+    <meta name="description" content="留一点时间给自己。一个简单、私密的日常情绪关怀与减压空间。">
+    <title>缓缓 — 给自己一点喘息</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="缓缓，回到首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none"><path d="M6 22c5.7 0 5.7-8 11.4-8s5.7 8 11.4 8M6 28c5.7 0 5.7-8 11.4-8s5.7 8 11.4 8" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><circle cx="27.8" cy="10" r="3" fill="currentColor"/></svg>
+        </span>
+        <span>缓缓<span class="brand-period">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#checkin">心情签到</a>
+        <a href="#breathe">呼吸一下</a>
+        <a href="#pause">片刻休息</a>
+      </nav>
+      <a class="header-cta" href="#checkin">留一点时间 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main-content">
+      <section class="hero page-wrap" id="home">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> 给忙碌生活的一个小小暂停</div>
+          <h1>不必马上变好。<br><span>先好好呼吸。</span></h1>
+          <p class="hero-intro">不管今天是什么样子，这里都有一个小小的空间，<br class="desktop-break">让你停下来，听听自己。</p>
+          <a class="button button-dark" href="#checkin">从此刻开始 <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="note-sparkle" aria-hidden="true">✳</span> 不需要准备好，来就可以。</div>
+        </div>
+        <div class="hero-art" role="group" aria-label="缓缓每日海报">
+          <div class="poster-credit">
+            <span>缓缓 · 给今天的自己</span>
+            <span class="poster-serial">A MOMENT FOR YOU</span>
+          </div>
+          <div class="poster-date">
+            <span class="poster-month" id="poster-month">DAILY</span>
+            <time class="poster-day" id="poster-day" datetime="">—</time>
+          </div>
+          <div class="poster-quote">
+            <p>抱一抱自己，<br>再继续向前。</p>
+            <div class="poster-date-note">
+              <span id="poster-weekday">—</span>
+              <time id="poster-full-date" datetime="">—</time>
+            </div>
+          </div>
+          <div class="poster-picture" role="img" aria-label="两个人彼此拥抱的原创剪影插画">
+            <svg viewBox="0 0 360 440" fill="none" aria-hidden="true">
+              <path class="picture-wash" d="M57 28C93 10 126 26 160 19c49-11 110 7 132 46 20 35 6 80 20 115 15 38 1 77 9 111 8 38-9 85-48 103-45 21-80 2-123 10-42 9-91 4-114-30-26-38-11-77-24-115-14-42 6-84-5-124C-3 93 9 49 57 28Z"/>
+              <g class="picture-grain" aria-hidden="true">
+                <circle cx="48" cy="94" r="2"/><circle cx="286" cy="75" r="2"/>
+                <circle cx="45" cy="312" r="1.5"/><circle cx="296" cy="287" r="2"/>
+                <circle cx="80" cy="365" r="1.5"/><circle cx="259" cy="351" r="1.5"/>
+                <path d="M40 143c8-5 12-5 19 0M279 124c8-5 13-5 19 0M54 271c7-4 12-4 17 0"/>
+              </g>
+              <path class="figure-back" d="M122 180c-28 1-51 20-58 49-7 29-3 76 8 107 9 25 25 42 46 42 19 0 31-15 28-33l-7-53c15 22 37 37 68 39 15 1 25-8 25-20 0-13-10-19-25-22-21-5-35-20-42-43l-8-30c-7-25-17-38-35-38Z"/>
+              <path class="figure-front" d="M207 157c31 0 53 24 56 56 2 25-8 43-22 60 17 11 31 22 37 43 7 24 1 48-18 59-17 10-39 6-50-12l-25-42-18 37c-10 20-30 27-48 18-21-11-27-36-17-58l22-50c-16-18-22-39-18-64 6-30 33-47 60-47Z"/>
+              <circle class="figure-head-back" cx="118" cy="147" r="33"/>
+              <circle class="figure-head-front" cx="207" cy="129" r="35"/>
+              <path class="figure-hair" d="M171 128c1-26 16-43 39-43 22 0 37 17 37 39-8-4-15-12-19-20-13 13-33 21-57 24Z"/>
+              <path class="embrace" d="M102 222c18-19 43-22 65-10 19 10 32 27 49 34 15 6 32 3 45-7 9-7 20-6 25 2 6 9 0 19-9 25-24 16-53 20-79 9-20-9-33-28-51-35-11-4-20-2-29 5"/>
+              <path class="embrace-detail" d="M132 202c8 2 15 6 21 12M221 210c-8 7-14 14-18 22"/>
+              <path class="picture-spark" d="m77 89 4 11 11 4-11 4-4 11-4-11-11-4 11-4 4-11ZM273 211l3 8 8 3-8 3-3 8-3-8-8-3 8-3 3-8Z"/>
+              <path class="picture-stamp" d="M44 351c13-8 28-7 35 5 7 11 1 25-12 30-13 6-27-2-29-15-1-8 1-15 6-20Z"/>
+              <path class="picture-stamp-mark" d="m55 365 7-6 8 6-8 7-7-7Z"/>
+            </svg>
+          </div>
+          <div class="poster-side-title" aria-label="宜拥抱自己">
+            <span>宜</span><span>拥</span><span>抱</span><span>自</span><span>己</span>
+          </div>
+          <div class="poster-signoff">
+            <span>今天也给自己一点温柔</span>
+            <span class="poster-seal" aria-hidden="true">缓</span>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <span>给今天的自己一点余地</span>
+          <span>往下，慢慢来 <span aria-hidden="true">↓</span></span>
+        </div>
+      </section>
+
+      <section class="daily-section section-wrap" id="checkin">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-number">01 /</span> 心情签到</div>
+            <h2>此刻的你，<span>感觉如何？</span></h2>
+          </div>
+          <p>不用分析，也没有对错。<br>只是给自己一个被看见的机会。</p>
+        </div>
+        <div class="checkin-card">
+          <div class="checkin-main">
+            <div class="question-row">
+              <span class="tiny-label">就从现在开始</span>
+              <span class="today-date" id="today-date" aria-live="polite"></span>
+            </div>
+            <fieldset class="mood-fieldset">
+              <legend class="visually-hidden">选择你现在的心情</legend>
+              <button class="mood-option" type="button" data-mood="很棒" aria-pressed="false">
+                <span class="mood-face" aria-hidden="true">☀</span><span>很棒</span>
+              </button>
+              <button class="mood-option" type="button" data-mood="还不错" aria-pressed="false">
+                <span class="mood-face" aria-hidden="true">☺</span><span>还不错</span>
+              </button>
+              <button class="mood-option" type="button" data-mood="一般般" aria-pressed="false">
+                <span class="mood-face" aria-hidden="true">◡</span><span>一般般</span>
+              </button>
+              <button class="mood-option" type="button" data-mood="有点累" aria-pressed="false">
+                <span class="mood-face" aria-hidden="true">☁</span><span>有点累</span>
+              </button>
+              <button class="mood-option" type="button" data-mood="不太好" aria-pressed="false">
+                <span class="mood-face" aria-hidden="true">☂</span><span>不太好</span>
+              </button>
+            </fieldset>
+            <label class="note-label" for="mood-note">如果愿意，可以多说一点 <span>（仅自己可见）</span></label>
+            <textarea id="mood-note" maxlength="240" rows="2" placeholder="是什么让今天的你有这样的感受？"></textarea>
+            <div class="checkin-actions">
+              <button class="button button-dark button-small" id="save-checkin" type="button" disabled>记下此刻 <span aria-hidden="true">↗</span></button>
+              <span class="save-hint" id="save-hint" aria-live="polite">选择一个心情，就可以保存。</span>
+            </div>
+          </div>
+          <aside class="checkin-aside">
+            <span class="aside-flower" aria-hidden="true">✳</span>
+            <span class="tiny-label">一点提醒</span>
+            <p>你不必把每件事都处理好，才能允许自己休息。</p>
+            <div class="aside-rule"></div>
+            <span class="privacy-lock"><span aria-hidden="true">◈</span> 记录保存在这台设备上</span>
+          </aside>
+        </div>
+        <div class="history-area">
+          <div class="history-title">
+            <span class="tiny-label">最近的自己</span>
+            <div class="history-actions">
+              <button type="button" class="text-button" id="export-history" hidden>导出 JSON <span aria-hidden="true">↓</span></button>
+              <button type="button" class="text-button" id="clear-history" hidden>清除记录 <span aria-hidden="true">×</span></button>
+            </div>
+          </div>
+          <div class="history-list" id="history-list"></div>
+          <p class="empty-history" id="empty-history">你的心情记录会留在这里。只有你自己能看到。</p>
+          <p class="history-privacy">心情记录只保存在当前浏览器；清理浏览器数据可能会删除它们。导出的 JSON 文件包含你的记录，请保存在私密位置。</p>
+        </div>
+      </section>
+
+      <section class="breathing-section" id="breathe">
+        <div class="breathing-inner section-wrap">
+          <div class="breathing-copy">
+            <div class="eyebrow"><span class="eyebrow-number">02 /</span> 呼吸练习</div>
+            <h2>给思绪一点<br><span>慢下来的时间。</span></h2>
+            <p>试着跟随圆圈的节奏：吸气、停留、呼气。<br>不需要做到完美，舒服就好。</p>
+            <div class="breath-pattern"><span>吸气 4 秒</span><i></i><span>停留 4 秒</span><i></i><span>呼气 6 秒</span></div>
+          </div>
+          <div class="breathing-practice">
+            <div class="breath-orbit orbit-one"></div>
+            <div class="breath-orbit orbit-two"></div>
+            <div class="breath-circle" id="breath-circle">
+              <span class="breath-instruction" id="breath-instruction" aria-live="polite">准备好时，开始</span>
+              <span class="breath-count" id="breath-count" aria-hidden="true">—</span>
+            </div>
+            <div class="breath-controls">
+              <button class="button button-light" id="breath-toggle" type="button">开始练习 <span aria-hidden="true">→</span></button>
+              <button class="breath-stop" id="breath-stop" type="button" hidden>结束练习</button>
+            </div>
+            <span class="breath-duration" id="breath-duration">大约 1 分钟 · 随时可以停下</span>
+          </div>
+          <div class="breathing-deco" aria-hidden="true">BREATHE<br>IN YOUR OWN<br>RHYTHM</div>
+        </div>
+      </section>
+
+      <section class="pause-section section-wrap" id="pause">
+        <div class="section-heading pause-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-number">03 /</span> 片刻休息</div>
+            <h2>很小的一步，<span>也值得。</span></h2>
+          </div>
+          <button class="button button-outline" id="new-pause" type="button">给我一个小建议 <span aria-hidden="true">↻</span></button>
+        </div>
+        <div class="ritual-card" aria-live="polite">
+          <div class="ritual-number">一<span>分钟</span></div>
+          <div class="ritual-copy">
+            <span class="tiny-label">给此刻的你</span>
+            <p id="ritual-text">站起来，看看窗外。找到一个远处的物体，慢慢看它十秒钟。</p>
+          </div>
+          <span class="ritual-star" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="closing-section">
+        <div class="closing-decoration" aria-hidden="true">✳</div>
+        <p>人生不是一场需要追赶的比赛。</p>
+        <h2>慢一点，<span>也在前进。</span></h2>
+        <a href="#home">回到此刻 <span aria-hidden="true">↑</span></a>
+        <div class="closing-signature">今天也辛苦了。<span>— 缓缓</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home">缓缓<span>.</span></a>
+      <p>一个日常关怀的小空间，不提供诊断或治疗。心情记录留在当前浏览器，不会上传。</p>
+      <a class="source-link" href="https://www.who.int/news-room/fact-sheets/detail/mental-health-strengthening-our-response" target="_blank" rel="noreferrer">了解心理健康与支持 <span aria-hidden="true">↗</span></a>
+      <div class="footer-support">
+        <div class="support-copy">
+          <strong>需要专业支持？</strong>
+          <span>中国大陆全国统一心理援助热线；服务时段可能因地区不同。</span>
+        </div>
+        <a class="support-number" href="tel:12356">12356 <span>拨打热线</span></a>
+        <a class="support-source" href="https://www.gov.cn/zhengce/zhengceku/content_6994470.htm" target="_blank" rel="noreferrer">官方政策来源 <span aria-hidden="true">↗</span></a>
+        <p class="support-emergency">如有即时人身危险，请拨打 120 或前往就近急诊。若你不在中国大陆，请联系所在地的急救或心理援助服务。</p>
+      </div>
+      <div class="footer-bottom"><span>© 2026 缓缓</span><span>你的记录只保存在你的设备中</span></div>
+    </footer>
+  </body>
+</html>
